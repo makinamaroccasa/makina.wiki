@@ -1,0 +1,11 @@
+<a href="http://www.makina.ma/annonce/grues-forage-et-manutention/nacelle-automotrice/haulotte-h25-tpx/">nacelle-automotrice</a>
+    <a href="http://www.makina.ma/annonce/chariots-elevateurs-et-materiel-de-magasinage/chariot-a-bras-telescopique-machines-pour-pieces/manitou-mt1740-sl-2005/">chariot-a-bras-telescopique-machines-pour-pieces</a>
+    <a href="http://www.makina.ma/annonce/grues-forage-et-manutention/nacelle-automotrice/grove-amz-86xt-2003/">nacelle-automotrice</a>
+    <a href="http://www.makina.ma/annonce/grues-forage-et-manutention/nacelle-automotrice/grove-amz-131-xt-2002/">nacelle-automotrice</a>
+    <a href="http://www.makina.ma/annonce/chariots-elevateurs-et-materiel-de-magasinage/chariot-a-bras-telescopique-machines-pour-pieces/jcb-535-125-2008/">chariot-a-bras-telescopique-machines-pour-pieces</a>
+    <a href="http://www.makina.ma/annonce/chariots-elevateurs-et-materiel-de-magasinage/chariot-elevateur-a-fourches-frontal/linde-h80d900-02/"></a>
+    <a href="http://www.makina.ma/annonce/travaux-publics/groupes-electrogene/sdmo-r300-2005/">groupes-electrogene</a>
+    <a href="http://www.makina.ma/annonce/grues-forage-et-manutention/grue-mobile/kamaz-%D0%BAs-65711-27-19-2013/">grue-mobile</a>
+    <a href="http://www.makina.ma/annonce/grues-forage-et-manutention/nacelle-automotrice/jlg-120hx-2000/">nacelle-automotrice</a>
+    <a href="http://www.makina.ma/annonce/grues-forage-et-manutention/nacelle-automotrice/grove-a125j-2003/">nacelle-automotrice</a>
+    <a href="http://www.makina.ma/annonce/travaux-publics/tractopelle/jcb-3-cx-2007/">tractopelle</a>
